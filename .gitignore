@@ -1,0 +1,27 @@
+
+# C++ compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.out
+*.exe
+
+# Current executable
+/main
+
+# macOS debugging symbols
+*.dSYM/
+
+# CMake build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# macOS files
+.DS_Store
+
+# VS Code
+# VS Code configuration
+.vscode/
