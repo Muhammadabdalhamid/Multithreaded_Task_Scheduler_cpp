@@ -25,3 +25,11 @@ CMakeCache.txt
 # VS Code
 # VS Code configuration
 .vscode/
+
+# ESP-IDF generated configuration and backups
+sdkconfig
+sdkconfig.old
+
+# Python cache
+__pycache__/
+*.pyc
